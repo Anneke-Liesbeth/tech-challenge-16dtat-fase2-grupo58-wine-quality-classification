@@ -1,5 +1,5 @@
 # Classificando a Qualidade de Vinhos com Machine Learning
-**Tech Challenge — Fase 2 - Pós-Tech Data Analytics (Grupo 3)**
+**Tech Challenge - Fase 2 - Pós-Tech Data Analytics (Grupo 3)**
 
 Avaliar vinho só pela prova sensorial leva tempo e varia de pessoa para pessoa. Aqui, o objetivo é treinar modelos de classificação com dados físico-químicos para separar vinhos de **alta qualidade** (`nota >= 7`) dos demais (`nota < 7`), apoiando decisões de produção e padronização.
 
